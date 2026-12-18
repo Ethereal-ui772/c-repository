@@ -72,3 +72,5 @@ IPCH/
 *.ipdb
 *.iobj
 
+*.user
+*.user
