@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C语言习题.vcxproj" Id="2fca23c6-2dcc-423b-9c04-a5d613456006" />
+</Solution>
